@@ -1,0 +1,482 @@
+{
+  "dur": 173.267,
+  "order": [
+    "evening",
+    "problem",
+    "turn",
+    "loop",
+    "order",
+    "quote",
+    "invoice",
+    "tools",
+    "approve",
+    "brief",
+    "india_base",
+    "india_upi",
+    "india_msg",
+    "market",
+    "pilot",
+    "impact",
+    "close"
+  ],
+  "scenes": {
+    "evening": {
+      "t0": 0,
+      "t1": 12.514,
+      "lines": [
+        "01_hook_1",
+        "02_hook_2"
+      ]
+    },
+    "problem": {
+      "t0": 12.514,
+      "t1": 34.838,
+      "lines": [
+        "03_prob_reply",
+        "04_prob_admin",
+        "05_prob_cod",
+        "06_prob_line"
+      ]
+    },
+    "turn": {
+      "t0": 34.838,
+      "t1": 43.651,
+      "lines": [
+        "07_turn_q",
+        "08_turn_title"
+      ]
+    },
+    "loop": {
+      "t0": 43.651,
+      "t1": 52.071,
+      "lines": [
+        "09_loop"
+      ]
+    },
+    "order": {
+      "t0": 52.071,
+      "t1": 60.166,
+      "lines": [
+        "10_voice"
+      ]
+    },
+    "quote": {
+      "t0": 60.166,
+      "t1": 69.22,
+      "lines": [
+        "11_quote"
+      ]
+    },
+    "invoice": {
+      "t0": 69.22,
+      "t1": 78.039,
+      "lines": [
+        "12_invoice"
+      ]
+    },
+    "tools": {
+      "t0": 78.039,
+      "t1": 86.17,
+      "lines": [
+        "13_tools"
+      ]
+    },
+    "approve": {
+      "t0": 86.17,
+      "t1": 92.524,
+      "lines": [
+        "14_approve"
+      ]
+    },
+    "brief": {
+      "t0": 92.524,
+      "t1": 99.999,
+      "lines": [
+        "15_brief"
+      ]
+    },
+    "india_base": {
+      "t0": 99.999,
+      "t1": 111.822,
+      "lines": [
+        "16_india_base"
+      ]
+    },
+    "india_upi": {
+      "t0": 111.822,
+      "t1": 117.287,
+      "lines": [
+        "17_india_upi"
+      ]
+    },
+    "india_msg": {
+      "t0": 117.287,
+      "t1": 124.645,
+      "lines": [
+        "18_india_msg"
+      ]
+    },
+    "market": {
+      "t0": 124.645,
+      "t1": 133.693,
+      "lines": [
+        "19_market"
+      ]
+    },
+    "pilot": {
+      "t0": 133.693,
+      "t1": 142.856,
+      "lines": [
+        "20_pilot"
+      ]
+    },
+    "impact": {
+      "t0": 142.856,
+      "t1": 160.019,
+      "lines": [
+        "21_impact"
+      ]
+    },
+    "close": {
+      "t0": 160.019,
+      "t1": 173.267,
+      "lines": [
+        "22_close"
+      ]
+    }
+  },
+  "lines": {
+    "01_hook_1": {
+      "t0": 1.3,
+      "t1": 7.751,
+      "text": "7:10 on a Tuesday evening in Pune. At Godavari Masale & Pickles, the WhatsApp orders are pouring in.",
+      "scene": "evening"
+    },
+    "02_hook_2": {
+      "t0": 8.301,
+      "t1": 11.864,
+      "text": "Every message wants an answer. And one order is about to slip past.",
+      "scene": "evening"
+    },
+    "03_prob_reply": {
+      "t0": 12.964,
+      "t1": 16.974,
+      "text": "Replies take 2–4 hours. By then, the customer has bought somewhere else.",
+      "scene": "problem"
+    },
+    "04_prob_admin": {
+      "t0": 17.524,
+      "t1": 23.724,
+      "text": "The owner spends 5 hours a day on orders, quotes, payment screenshots, GST bills and courier follow-ups.",
+      "scene": "problem"
+    },
+    "05_prob_cod": {
+      "t0": 24.274,
+      "t1": 29.415,
+      "text": "And cash on delivery? 37.5% comes back. Prepaid? Just over 5%.",
+      "scene": "problem"
+    },
+    "06_prob_line": {
+      "t0": 29.965,
+      "t1": 34.188,
+      "text": "SMBs sell on WhatsApp. But operations run on memory and screenshots.",
+      "scene": "problem"
+    },
+    "07_turn_q": {
+      "t0": 35.738,
+      "t1": 37.304,
+      "text": "What if the chat could run the business?",
+      "scene": "turn"
+    },
+    "08_turn_title": {
+      "t0": 37.854,
+      "t1": 42.351,
+      "text": "SAARTHI. A WhatsApp-native sales and order-to-cash agent for Indian SMBs.",
+      "scene": "turn"
+    },
+    "09_loop": {
+      "t0": 44.301,
+      "t1": 51.471,
+      "text": "Understand. Decide. Act. Approve. Audit. Not a chatbot wrapper: an agent that acts, with checks, and a human in the loop.",
+      "scene": "loop"
+    },
+    "10_voice": {
+      "t0": 52.421,
+      "t1": 59.846,
+      "text": "A customer sends a voice note in Hinglish: two kilos of kanda-lasun masala, one mango pickle, Kothrud, cash on delivery.",
+      "scene": "order"
+    },
+    "11_quote": {
+      "t0": 60.516,
+      "t1": 68.9,
+      "text": "SAARTHI checks catalog, stock and pincode, quotes ₹1,152.50 with GST and shipping, and sends a UPI link.",
+      "scene": "quote"
+    },
+    "12_invoice": {
+      "t0": 69.57,
+      "t1": 77.719,
+      "text": "Payment reconciles itself. A GST invoice is generated and sent. Picklist, tracking and COD confirmation before dispatch.",
+      "scene": "invoice"
+    },
+    "13_tools": {
+      "t0": 78.389,
+      "t1": 85.85,
+      "text": "11 live India tools do the real work. Deterministic code handles tax and validation, so no invented tax numbers.",
+      "scene": "tools"
+    },
+    "14_approve": {
+      "t0": 86.52,
+      "t1": 92.204,
+      "text": "Discounts over 10%, refunds, unmatched payments? Those go to the owner, with a full audit log.",
+      "scene": "approve"
+    },
+    "15_brief": {
+      "t0": 92.874,
+      "t1": 99.649,
+      "text": "At 8 PM, one WhatsApp brief: orders, cash collected, pending, RTO-risk, approvals, unanswered questions.",
+      "scene": "brief"
+    },
+    "16_india_base": {
+      "t0": 100.449,
+      "t1": 111.372,
+      "text": "India runs on small business: 10.4 crore MSME registrations, 500M+ WhatsApp users, 1.71 crore active GST registrations.",
+      "scene": "india_base"
+    },
+    "17_india_upi": {
+      "t0": 112.172,
+      "t1": 116.967,
+      "text": "UPI moved 24.7 billion payments in November 2026.",
+      "scene": "india_upi"
+    },
+    "18_india_msg": {
+      "t0": 117.637,
+      "t1": 124.245,
+      "text": "A WhatsApp utility message costs ₹0.115. Marketing: ₹0.8631.",
+      "scene": "india_msg"
+    },
+    "19_market": {
+      "t0": 125.095,
+      "t1": 133.093,
+      "text": "1% of GST-registered businesses × ₹999/month ≈ ₹205 crore ARR.",
+      "scene": "market"
+    },
+    "20_pilot": {
+      "t0": 134.043,
+      "t1": 142.536,
+      "text": "An illustrative pilot: Godavari Masale & Pickles, Pune. 450 orders/month, 90% WhatsApp, 70% COD.",
+      "scene": "pilot"
+    },
+    "21_impact": {
+      "t0": 143.206,
+      "t1": 159.469,
+      "text": "With SAARTHI: replies under 30 seconds, 24×7. Up to +15–20% orders captured. Admin down to ~45 min/day. ~90% UPI auto-matched. 100% orders auto-invoiced. COD RTO targeted under 15%.",
+      "scene": "impact"
+    },
+    "22_close": {
+      "t0": 160.869,
+      "t1": 167.667,
+      "text": "Every Indian SMB deserves a saarthi. Not another chatbot — an agent that gets the order paid, billed and delivered.",
+      "scene": "close"
+    }
+  },
+  "captions": [
+    {
+      "id": "01_hook_1",
+      "scene": "evening",
+      "t0": 1.18,
+      "t1": 8.051,
+      "text": "7:10 on a Tuesday evening in Pune. At Godavari Masale & Pickles, the WhatsApp orders are pouring in.",
+      "speech0": 1.3,
+      "speech1": 7.751
+    },
+    {
+      "id": "02_hook_2",
+      "scene": "evening",
+      "t0": 8.181,
+      "t1": 12.364,
+      "text": "Every message wants an answer. And one order is about to slip past.",
+      "speech0": 8.301,
+      "speech1": 11.864
+    },
+    {
+      "id": "03_prob_reply",
+      "scene": "problem",
+      "t0": 12.844,
+      "t1": 17.274,
+      "text": "Replies take 2–4 hours. By then, the customer has bought somewhere else.",
+      "speech0": 12.964,
+      "speech1": 16.974
+    },
+    {
+      "id": "04_prob_admin",
+      "scene": "problem",
+      "t0": 17.404,
+      "t1": 24.024,
+      "text": "The owner spends 5 hours a day on orders, quotes, payment screenshots, GST bills and courier follow-ups.",
+      "speech0": 17.524,
+      "speech1": 23.724
+    },
+    {
+      "id": "05_prob_cod",
+      "scene": "problem",
+      "t0": 24.154,
+      "t1": 29.715,
+      "text": "And cash on delivery? 37.5% comes back. Prepaid? Just over 5%.",
+      "speech0": 24.274,
+      "speech1": 29.415
+    },
+    {
+      "id": "06_prob_line",
+      "scene": "problem",
+      "t0": 29.845,
+      "t1": 34.688,
+      "text": "SMBs sell on WhatsApp. But operations run on memory and screenshots.",
+      "speech0": 29.965,
+      "speech1": 34.188
+    },
+    {
+      "id": "07_turn_q",
+      "scene": "turn",
+      "t0": 35.618,
+      "t1": 37.604,
+      "text": "What if the chat could run the business?",
+      "speech0": 35.738,
+      "speech1": 37.304
+    },
+    {
+      "id": "08_turn_title",
+      "scene": "turn",
+      "t0": 37.734,
+      "t1": 42.851,
+      "text": "SAARTHI. A WhatsApp-native sales and order-to-cash agent for Indian SMBs.",
+      "speech0": 37.854,
+      "speech1": 42.351
+    },
+    {
+      "id": "09_loop",
+      "scene": "loop",
+      "t0": 44.181,
+      "t1": 51.951,
+      "text": "Understand. Decide. Act. Approve. Audit. Not a chatbot wrapper: an agent that acts, with checks, and a human in the loop.",
+      "speech0": 44.301,
+      "speech1": 51.471
+    },
+    {
+      "id": "10_voice",
+      "scene": "order",
+      "t0": 52.301,
+      "t1": 60.046,
+      "text": "A customer sends a voice note in Hinglish: two kilos of kanda-lasun masala, one mango pickle, Kothrud, cash on delivery.",
+      "speech0": 52.421,
+      "speech1": 59.846
+    },
+    {
+      "id": "11_quote",
+      "scene": "quote",
+      "t0": 60.396,
+      "t1": 69.1,
+      "text": "SAARTHI checks catalog, stock and pincode, quotes ₹1,152.50 with GST and shipping, and sends a UPI link.",
+      "speech0": 60.516,
+      "speech1": 68.9
+    },
+    {
+      "id": "12_invoice",
+      "scene": "invoice",
+      "t0": 69.45,
+      "t1": 77.919,
+      "text": "Payment reconciles itself. A GST invoice is generated and sent. Picklist, tracking and COD confirmation before dispatch.",
+      "speech0": 69.57,
+      "speech1": 77.719
+    },
+    {
+      "id": "13_tools",
+      "scene": "tools",
+      "t0": 78.269,
+      "t1": 86.05,
+      "text": "11 live India tools do the real work. Deterministic code handles tax and validation, so no invented tax numbers.",
+      "speech0": 78.389,
+      "speech1": 85.85
+    },
+    {
+      "id": "14_approve",
+      "scene": "approve",
+      "t0": 86.4,
+      "t1": 92.404,
+      "text": "Discounts over 10%, refunds, unmatched payments? Those go to the owner, with a full audit log.",
+      "speech0": 86.52,
+      "speech1": 92.204
+    },
+    {
+      "id": "15_brief",
+      "scene": "brief",
+      "t0": 92.754,
+      "t1": 99.879,
+      "text": "At 8 PM, one WhatsApp brief: orders, cash collected, pending, RTO-risk, approvals, unanswered questions.",
+      "speech0": 92.874,
+      "speech1": 99.649
+    },
+    {
+      "id": "16_india_base",
+      "scene": "india_base",
+      "t0": 100.329,
+      "t1": 111.702,
+      "text": "India runs on small business: 10.4 crore MSME registrations, 500M+ WhatsApp users, 1.71 crore active GST registrations.",
+      "speech0": 100.449,
+      "speech1": 111.372
+    },
+    {
+      "id": "17_india_upi",
+      "scene": "india_upi",
+      "t0": 112.052,
+      "t1": 117.167,
+      "text": "UPI moved 24.7 billion payments in November 2026.",
+      "speech0": 112.172,
+      "speech1": 116.967
+    },
+    {
+      "id": "18_india_msg",
+      "scene": "india_msg",
+      "t0": 117.517,
+      "t1": 124.525,
+      "text": "A WhatsApp utility message costs ₹0.115. Marketing: ₹0.8631.",
+      "speech0": 117.637,
+      "speech1": 124.245
+    },
+    {
+      "id": "19_market",
+      "scene": "market",
+      "t0": 124.975,
+      "t1": 133.573,
+      "text": "1% of GST-registered businesses × ₹999/month ≈ ₹205 crore ARR.",
+      "speech0": 125.095,
+      "speech1": 133.093
+    },
+    {
+      "id": "20_pilot",
+      "scene": "pilot",
+      "t0": 133.923,
+      "t1": 142.736,
+      "text": "An illustrative pilot: Godavari Masale & Pickles, Pune. 450 orders/month, 90% WhatsApp, 70% COD.",
+      "speech0": 134.043,
+      "speech1": 142.536
+    },
+    {
+      "id": "21_impact",
+      "scene": "impact",
+      "t0": 143.086,
+      "t1": 159.899,
+      "text": "With SAARTHI: replies under 30 seconds, 24×7. Up to +15–20% orders captured. Admin down to ~45 min/day. ~90% UPI auto-matched. 100% orders auto-invoiced. COD RTO targeted under 15%.",
+      "speech0": 143.206,
+      "speech1": 159.469
+    },
+    {
+      "id": "22_close",
+      "scene": "close",
+      "t0": 160.749,
+      "t1": 168.167,
+      "text": "Every Indian SMB deserves a saarthi. Not another chatbot — an agent that gets the order paid, billed and delivered.",
+      "speech0": 160.869,
+      "speech1": 167.667
+    }
+  ]
+}

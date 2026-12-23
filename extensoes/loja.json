@@ -1,0 +1,41 @@
+{
+  "saarthi/retorno-de-paciente": {
+    "publisher_label": "SAARTHI",
+    "repository": "https://github.com/saarthi",
+    "tags": [
+      "clinica",
+      "retorno",
+      "agenda"
+    ],
+    "published_at": "2026-09-18"
+  },
+  "saarthi/carrinho-abandonado": {
+    "publisher_label": "SAARTHI",
+    "repository": "https://github.com/saarthi",
+    "tags": [
+      "ecommerce",
+      "vendas",
+      "recuperacao"
+    ],
+    "published_at": "2026-09-18"
+  },
+  "saarthi/primeira-semana": {
+    "publisher_label": "SAARTHI",
+    "repository": "https://github.com/saarthi",
+    "tags": [
+      "equipe",
+      "treinamento"
+    ],
+    "published_at": "2026-09-18"
+  },
+  "saarthi/consulta-de-laudos": {
+    "publisher_label": "SAARTHI",
+    "repository": "https://github.com/saarthi",
+    "tags": [
+      "clinica",
+      "laudo",
+      "atendimento"
+    ],
+    "published_at": "2026-10-26"
+  }
+}

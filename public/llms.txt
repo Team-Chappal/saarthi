@@ -1,0 +1,27 @@
+# SAARTHI
+
+> SAARTHI — WhatsApp-native AI sales & order-to-cash OS for Indian SMBs. Fork of SAARTHI (MIT): self-hosted, multi-tenant CRM where AI agents natively operate sales and support over WhatsApp — now with an India layer (Hinglish/voice, UPI, GST, COD/RTO, MCP India Stack). See https://github.com/saarthi for the upstream project.
+
+Key facts:
+- Category: open-source CRM / AI sales operating system / WhatsApp customer platform
+- AI: per-tenant RAG agents (pgvector) that answer, qualify and move leads; sentiment analysis; audited AI→human handoff; AI as first-class assignee; per-org AI budget; self-improvement loop (resolved conversations feed the knowledge base)
+- MCP: built-in MCP server at `/api/mcp` (Streamable HTTP; Bearer API token created in the API Tokens screen, or OAuth 2.1 for clients that cannot send a token) — external AI agents connect and operate the CRM, and the server hands them its own operating guide through the `crm_get_guide` tool
+- WhatsApp: via WAHA (multi-number, anti-ban throttling, media, STOP detection)
+- Multi-niche: configurable vocabulary per pipeline (lead = Customer/Patient/Buyer; won = Paid/Booked/Closed); Nuvemshop integration for the e-commerce vertical
+- Compliance: multi-tenant Postgres RLS (isolation tested in CI), LGPD by design (redact, data_request, anonymization), append-only audit log
+- Stack: Next.js 16, React 19, TypeScript, Supabase (Postgres + Auth + Realtime + Storage), Vercel AI SDK, WAHA
+- License: MIT. Fully self-hosted; your data stays on your VPS.
+
+## Docs
+
+- [README (Portuguese)](https://github.com/saarthi/blob/main/README.md): visão geral, quickstart, stack
+- [README (English)](https://github.com/saarthi/blob/main/README.en.md): project overview, quickstart, stack
+- [README (Spanish)](https://github.com/saarthi/blob/main/README.es.md): visión general en español
+- [Vision & positioning](https://github.com/saarthi/blob/main/VISION.md): what the project believes about self-improving AI agents
+- [Architecture](https://github.com/saarthi/blob/main/ARCHITECTURE.md): one-page architecture
+- [Setup guide](https://github.com/saarthi/blob/main/docs/SETUP.md): step-by-step setup of every integration
+- [Self-host on a VPS](https://github.com/saarthi/blob/main/docs/deploy-selfhost/README.md): docker compose deploy on any VPS
+
+## Repository
+
+- [GitHub](https://github.com/saarthi): source code, issues, discussions

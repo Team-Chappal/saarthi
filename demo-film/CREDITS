@@ -1,0 +1,53 @@
+SAARTHI — Every Indian SMB deserves a saarthi
+2:53 · 1920×1080 · 24 fps · English narration · burned-in captions + subtitles_en.srt
+
+Direction, story, design, character rig, animation and code: original, made for
+the SAARTHI project (UNTHOUGHT 2026, Track 01 — Agentic AI for Business).
+
+Style and engine
+  Stick-figure Explainer (theme #18), from Lemo-Opuscar
+  (https://github.com/lemomo-ai/lemo-opuscar).
+  Code: MIT. Style prompt and guides: CC BY-NC 4.0, with the library's
+  additional permission to use them to make and deliver films.
+  engine.js is adapted from the style's character grammar (even-hose limbs,
+  joined-hands links, pulse runs, warm paper); story, scenes, characters
+  (Ramesh-ji and the SAARTHI orange pulse) and every shot are original.
+  No LemoLab sign-off appears in the film.
+
+Fonts
+  Jost — SIL Open Font License 1.1.
+  Archivo — SIL Open Font License 1.1.
+  Licence texts: fonts/OFL-jost.txt and fonts/OFL-Archivo.txt.
+
+Voice
+  Kokoro-82M (Apache 2.0, hexgrad), voice af_heart, generated offline with
+  the kokoro-onnx runtime (MIT). Narration is synthetic; it is not a cloned
+  or impersonated human voice. WAVs are cached under voices/.
+
+Music
+  Original score synthesised with numpy and scipy in music/score.py
+  (kalimba, marimba, glockenspiel, pizzicato bass, soft percussion, pad,
+  sub). No samples, no library music, no third-party melody.
+
+Foley
+  Procedural, generated with the Lemo-Opuscar core/audio/sfx.py helpers (MIT)
+  and the synthesis in mix.py, placed from the picture's 279 sound events.
+
+Images
+  None. Every character, prop, diagram, chart, logo mark and end card is
+  drawn in code. No image generator, stock photograph, icon set or logo is
+  used.
+
+Data and claims
+  Market figures follow the SAARTHI research brief: Ministry of MSME Udyam +
+  UAP dashboard (Dec 2026); Meta/Kantar (2025); GSTN active registrations
+  (Nov 2026); NPCI UPI (Nov 2026); WhatsApp utility vs marketing message
+  rates. COD return rates: industry FY2026 data carried in the SAARTHI brief.
+  Godavari Masale & Pickles, Pune, is an ILLUSTRATIVE PILOT PROFILE; its
+  profile numbers are illustrative and all after-column outcomes are 30-day
+  pilot targets, not audited results. The order flow, invoice number
+  SRT/26-27/0012 and 8 PM brief are illustrative reconstructions of the
+  product behaviour described in the SAARTHI repository.
+
+No third-party interface, product brand, footage or melody appears in the
+film. You are responsible for the materials you use in it.
