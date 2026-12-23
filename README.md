@@ -13,7 +13,7 @@ An agent that acts, with deterministic India tools, human approvals and a full a
 [![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Supabase](https://img.shields.io/badge/Supabase-Postgres%20%2B%20RLS-3ECF8E?style=flat-square&logo=supabase&logoColor=white)](https://supabase.com/)
 [![India layer + schema tests](https://img.shields.io/badge/India%20layer%20%2B%20schema%20tests-34%20passing-2E7D32?style=flat-square)](#verification)
-[![Demo film](https://img.shields.io/badge/Demo%20film-2%3A53-E2673B?style=flat-square)](#the-film)
+[![Demo film](https://img.shields.io/badge/Demo%20film-2%3A53-E2673B?style=flat-square)](https://team-chappal.github.io/saarthi/#film)
 [![License: MIT](https://img.shields.io/badge/License-MIT-6E685E?style=flat-square)](LICENSE)
 
 **[Live showcase](https://team-chappal.github.io/saarthi/)** &nbsp;·&nbsp; **[Watch the film](https://team-chappal.github.io/saarthi/demo/saarthi-demo.mp4)** &nbsp;·&nbsp; **[Submission package](docs/SUBMISSION.md)** &nbsp;·&nbsp; **[Documentation](docs/README.md)**
@@ -36,7 +36,6 @@ An agent that acts, with deterministic India tools, human approvals and a full a
 
 - [Why SAARTHI](#why-saarthi)
 - [What is in this repository](#what-is-in-this-repository)
-- [The film](#the-film)
 - [How SAARTHI works](#how-saarthi-works)
 - [The India layer](#the-india-layer)
 - [Persistence and multi-tenancy](#persistence-and-multi-tenancy)
@@ -45,7 +44,6 @@ An agent that acts, with deterministic India tools, human approvals and a full a
 - [Run the full platform](#run-the-full-platform)
 - [Repository map](#repository-map)
 - [Documentation](#documentation)
-- [Roadmap](#roadmap)
 - [Hackathon context: UNTHOUGHT 2026](#hackathon-context-unthought-2026)
 - [Verification](#verification)
 
@@ -82,37 +80,10 @@ SAARTHI is built on a self-hosted, multi-tenant WhatsApp CRM and AI-agent platfo
 | **Golden-path demo** - one Hinglish order end to end, no Docker or API keys | Runnable, verified | [`scripts/saarthi-golden-path.ts`](scripts/saarthi-golden-path.ts) |
 | **Story film** - 2:53 English film in the Lemo-Opuscar Stick-figure Explainer theme | Rendered, source included | [`demo-film/`](demo-film/), [`docs/demo/`](docs/demo/) |
 | **Base platform** - Next.js 16 app, CRM, inbox, pipelines, agent engine, WhatsApp channels, MCP server, audit log, VPS kit | Present in the repository | [`app/`](app/), [`lib/`](lib/), [`vps-setup-kit/`](vps-setup-kit/) |
-| **Runtime wiring of India tables** - write-back MCP tools, India UI screens, live UPI webhook and WhatsApp sending | Next step | [Roadmap](#roadmap) |
+| **Runtime wiring of India tables** - write-back MCP tools, India UI screens, live UPI webhook and WhatsApp sending | Next step | [docs/INDIA-LAYER.md](docs/INDIA-LAYER.md#boundaries-and-next-steps) |
 
 > [!IMPORTANT]
 > **Scope, stated plainly.** The India library, 11 MCP tools, database schema with RLS, golden path and film are complete and verified. The India tables are not yet wired into runtime queries and write-back tools, and the inherited interface is not yet localised to English/Hinglish. The full self-hosted Next.js app needs Supabase, WhatsApp and AI provider credentials; the [live showcase](https://team-chappal.github.io/saarthi/) is a static site with the embedded film, architecture and walkthrough. See [docs/SUBMISSION.md](docs/SUBMISSION.md) for the full boundary list.
-
----
-
-## The film
-
-A 2:53 character-led story film, made entirely in code with the [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) library, in the **Stick-figure Explainer** theme with SAARTHI's own palette (cream paper, ink, signal orange).
-
-**The story.** 7:10 PM on a Tuesday in Pune. Ramesh-ji runs Godavari Masale & Pickles alone on the line while WhatsApp orders pour in and one waiting customer slips away. Replies take 2 to 4 hours, admin eats 5 hours a day, and 37.5% of COD orders come back. An orange pulse runs along the ground line and becomes **SAARTHI**. Ramesh-ji joins hands with the agent loop (Understand, Decide, Act, Approve, Audit), and we watch one Hinglish voice note become a paid, GST-invoiced, tracked, COD-confirmed order with an owner approval gate and an 8 PM brief. The circle widens to India's scale and market math, then closes with the shop owner, SAARTHI and the customers holding hands while the orange pulse runs through the line.
-
-| | |
-|---|---|
-| **Length and format** | 2:53, 1920x1080, 24 fps, H.264 + AAC, 23.7 MB |
-| **Narration** | English, Kokoro `af_heart` (local, offline, speed 1.16) |
-| **Score and sound** | Original score (kalimba, marimba, glockenspiel, pizzicato bass, soft kit, pad) plus procedural foley on 279 picture events |
-| **Captions** | Burned into the picture, plus [`subtitles_en.srt`](docs/demo/subtitles_en.srt) |
-| **Loudness** | -14.0 LUFS integrated, true peak -1.6 dBFS |
-| **Watch** | [Live showcase](https://team-chappal.github.io/saarthi/#film) · [Direct MP4](https://team-chappal.github.io/saarthi/demo/saarthi-demo.mp4) · [GitHub release v0.2.0](https://github.com/Team-Chappal/saarthi/releases/tag/v0.2.0) |
-| **Source** | [`demo-film/`](demo-film/) - `TREATMENT.md`, `CREDITS`, `film` JS, `music/score.py`, `mix.py`, `build.sh` |
-
-Inside the film:
-
-| The agent loop | The approval gate | The market math |
-|---|---|---|
-| ![Agent loop scene](docs/demo/loop.jpg) | ![Approval scene](docs/demo/approve.jpg) | ![Market math scene](docs/demo/market.jpg) |
-
-> [!NOTE]
-> Godavari Masale & Pickles, Pune, is an **illustrative pilot profile**, and every after-column outcome in the film and this repository is a **30-day pilot target**, not a measured result. All market figures come from the sources cited in the [business case](#impact-and-business-case).
 
 ---
 
@@ -422,28 +393,6 @@ saarthi/
 | [docs/BRANDING.md](docs/BRANDING.md) | SAARTHI brand defaults, palette, white-label resolution and developer rules |
 | [docs/README.md](docs/README.md) | Documentation index and reading paths by role |
 | [demo-film/README.md](demo-film/README.md) | Film deliverables, source map and one-command rebuild |
-
----
-
-## Roadmap
-
-**Done in this build**
-
-- [x] Deterministic India library: GSTIN, HSN/GST math and invoice builder, UPI link and matching, Hinglish/voice parsing, COD/RTO state machine, six playbooks, approvals and 8 PM brief.
-- [x] Eleven India MCP tools registered in the MCP runtime and catalog, with tests.
-- [x] Nine-table Supabase migration with tenant RLS and role policies, baseline mirror and static tests.
-- [x] Golden-path demo script and printable GST invoice artifact.
-- [x] 2:53 story film with source, treatment, captions, poster and rebuild script.
-- [x] Live GitHub Pages showcase, submission package and full documentation set.
-
-**Next 30 to 60 days**
-
-- [ ] Apply the India migration to a live Supabase/Postgres instance and register the nine tables in `tests/invariants/`.
-- [ ] Wire runtime queries and persistence-backed write MCP tools to the India tables.
-- [ ] India UI screens for the approval queue, UPI payments, GST invoices and owner brief, plus English/Hinglish localisation of the inherited UI.
-- [ ] Live wiring: WhatsApp Cloud API sending, UPI webhook to order matching, GST invoice delivery, courier and NDR events.
-- [ ] Seed the six playbooks and `SAARTHI_AGENT_INSTRUCTIONS` into onboarding and agent creation.
-- [ ] 30-day design-partner pilot with 10 D2C and food brands in Mumbai and Pune.
 
 ---
 

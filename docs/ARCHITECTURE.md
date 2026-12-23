@@ -200,4 +200,4 @@ Details, column notes and policy names are in [INDIA-LAYER.md](INDIA-LAYER.md#pe
 - Playbooks and `SAARTHI_AGENT_INSTRUCTIONS` are defined but not yet seeded into onboarding or agent creation.
 - India tables are not yet registered in `tests/invariants/`, which covers the core platform tables.
 
-The roadmap in [../README.md](../README.md#roadmap) tracks these items.
+The boundaries and next steps in [INDIA-LAYER.md](INDIA-LAYER.md#boundaries-and-next-steps) track these items.

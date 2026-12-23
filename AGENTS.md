@@ -67,7 +67,7 @@ For memory-constrained machines set `NODE_OPTIONS=--max-old-space-size=6144` and
 
 ## Current boundaries
 
-The India library, 11 MCP tools, persistence schema, golden path, film and documentation are in place. Runtime queries and write-back tools for the nine India tables, dedicated India UI screens, English/Hinglish localisation of the inherited interface, live UPI webhook and WhatsApp delivery, playbook seeding and a 30-day pilot are next steps. See the roadmap in [README.md](README.md#roadmap) and [docs/INDIA-LAYER.md](docs/INDIA-LAYER.md#boundaries-and-next-steps).
+The India library, 11 MCP tools, persistence schema, golden path, film and documentation are in place. Runtime queries and write-back tools for the nine India tables, dedicated India UI screens, English/Hinglish localisation of the inherited interface, live UPI webhook and WhatsApp delivery, playbook seeding and a 30-day pilot are next steps. See the boundaries and next steps in [docs/INDIA-LAYER.md](docs/INDIA-LAYER.md#boundaries-and-next-steps).
 
 ## Demo film and live showcase
 
